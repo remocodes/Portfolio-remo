@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reem Portfolio</title>
+  <link rel="stylesheet" href="master.css" />
+
+  <!-- Animate.css -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+  <!-- WOW.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <script>
+    new WOW().init();
+  </script>
+
+  <style>
+    /* تأثيرات بسيطة إضافية */
+    .btn {
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+    .btn:hover {
+      transform: scale(1.1);
+      background-color: #0077ff;
+      color: #fff;
+    }
+
+    .social-icons img {
+      width: 40px;
+      transition: transform 0.3s ease;
+    }
+    .social-icons img:hover {
+      transform: scale(1.2) rotate(10deg);
+    }
+
+    .contact-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .contact-form, .contact-info {
+      flex: 1;
+      min-width: 300px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header wow animate__animated animate__fadeInDown">
+    <nav class="navbar">
+      <img src="logo.jpg" alt="Logo" class="logo1 wow animate__animated animate__fadeInLeft">
+      <ul class="nav wow animate__animated animate__fadeInRight">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="wow animate__animated animate__fadeInUp">Contact Me</h2>
+
+      <div class="contact-content">
+        
+        <!-- نموذج التواصل -->
+        <form action="#" method="post" class="contact-form wow animate__animated animate__fadeInLeft">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <!-- معلومات التواصل + أيقونات -->
+        <div class="contact-info wow animate__animated animate__fadeInRight">
+          <h3>Get in touch</h3>
+          <p>Email: yourmail@example.com</p>
+          <p>Phone: +20 123 456 789</p>
+          <p>Location: Cairo, Egypt</p>
+          <div class="social-icons">
+            <a href="https://github.com/" target="_blank"><img src="github_logo_icon_229278.png" alt="GitHub"></a>
+            <a href="https://www.linkedin.com/" target="_blank"><img src="LinkedIn_logo_initials.png.webp" alt="LinkedIn"></a>
+            <a href="https://www.instagram.com/" target="_blank"><img src="instagram-logo_1199-122.jpg" alt="Instagram"></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- Footer -->
+  <footer class="footer wow animate__animated animate__fadeInUp" data-wow-delay="1.2s">
+    <p>© 2025 Reem Ahmed | All Rights Reserved</p>
+  </footer>
+
+
+
+</body>
+</html>
